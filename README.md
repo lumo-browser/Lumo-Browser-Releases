@@ -8,62 +8,55 @@ Lumo Browser is a modern web browser focused on delivering a fast, secure, and l
 
 ---
 
-## Features
+# Features
 
 - Lightweight browser architecture
 - Fast and responsive user experience
 - Modern development foundation
-- Open-source project
+- Open source
 - Community-driven development
 
 ---
 
 # Platform Support
 
-## Currently Supported
-
 | Platform | Status |
 |----------|--------|
+| Windows | Supported |
 | Debian | Supported |
 | Ubuntu | Supported |
 | Linux Mint | Supported |
 | Pop!_OS | Supported |
 | Kali Linux | Supported |
+| Arch Linux | Planned |
+| Fedora | Planned |
+| openSUSE | Planned |
+| Alpine Linux | Planned |
+| macOS | Planned |
 
-Current distribution is provided as a **`.deb`** package.
-
----
-
-## Planned Support
-
-The following platforms are planned for future releases:
-
-- Arch Linux
-- Manjaro
-- EndeavourOS
-- Fedora
-- RHEL
-- CentOS
-- openSUSE
-- Alpine Linux
-- Windows
-- macOS
+> **Note:** The current **v0.1.0** pre-launch release is distributed as a **`.deb` package for Debian-based Linux distributions**. Windows builds are also supported. Native packages for additional Linux distributions and macOS will be introduced in future releases.
 
 ---
 
 # Installation
 
-Download the latest **Lumo Browser v0.1.0** package from the **Releases** page.
+Download the latest **Lumo Browser v0.1.0** from the **Releases** page.
+
+## Windows
+
+Download the Windows installer or executable from the release assets and follow the installation wizard.
+
+---
 
 ## Debian / Ubuntu / Linux Mint / Pop!_OS / Kali Linux
 
-### Recommended
+Using `apt` (recommended):
 
 ```bash
 sudo apt install ./lumo-browser-0.1.0.deb
 ```
 
-### Alternative
+Or:
 
 ```bash
 sudo dpkg -i lumo-browser-0.1.0.deb
@@ -74,25 +67,19 @@ sudo apt --fix-broken install
 
 ## Arch Linux / Manjaro / EndeavourOS
 
-Native packages are **not yet available**.
-
-Support for Arch-based distributions is currently under development.
+Native packages are not yet available.
 
 ---
 
 ## Fedora / RHEL / CentOS
 
-Native RPM packages are **not yet available**.
-
-Support is planned for future releases.
+Native RPM packages are not yet available.
 
 ---
 
 ## openSUSE
 
-Native packages are **not yet available**.
-
-Support is planned.
+Native packages are not yet available.
 
 ---
 
@@ -102,9 +89,9 @@ Currently unsupported.
 
 ---
 
-## Future Native Package Managers
+## Future Package Managers
 
-The following installation methods are planned for future releases.
+Planned native installation methods include:
 
 ### Debian / Ubuntu
 
@@ -144,18 +131,18 @@ sudo apk add lumo-browser
 |----------|-------|
 | Version | 0.1.0 |
 | Release Type | Pre-Launch |
-| Platform | Linux (.deb) |
+| Supported Platforms | Windows, Debian-based Linux |
 | License | MIT |
 
-Lumo Browser is under active development. This release establishes the project's initial foundation. Future updates will focus on improving performance, stability, privacy, security, and expanding platform support.
+Lumo Browser is under active development. This release establishes the project's foundation while providing an early preview of its capabilities. Future releases will continue to improve performance, stability, privacy, security, and platform compatibility.
 
 ---
 
 # Contributing
 
-Contributions from the community are always welcome.
+Contributions are always welcome.
 
-You can contribute by:
+You can help by:
 
 - Reporting bugs
 - Opening Issues
@@ -163,7 +150,7 @@ You can contribute by:
 - Improving documentation
 - Submitting Pull Requests
 
-Please provide as much information as possible when reporting an issue, including:
+When reporting an issue, please include:
 
 - Operating system
 - Browser version
@@ -183,15 +170,13 @@ Please provide as much information as possible when reporting an issue, includin
 
 # Roadmap
 
-Our current roadmap includes:
+Upcoming milestones include:
 
-- Improved browser performance
+- Performance optimizations
 - Enhanced privacy features
-- Security improvements
+- Improved security
 - Better UI/UX
-- Cross-platform support
-- Native packages for multiple Linux distributions
-- Windows support
+- Native packages for more Linux distributions
 - macOS support
 - Extension ecosystem
 - Continuous stability improvements
@@ -202,16 +187,16 @@ Our current roadmap includes:
 
 Lumo Browser is an open-source project, and community support is essential to its growth.
 
-If you would like to help, you can:
+You can support us by:
 
-- Test the latest releases
-- Identify and report bugs
-- Open Issues
-- Suggest improvements
-- Submit Pull Requests
-- Contribute to documentation
+- Testing pre-launch releases
+- Identifying bugs
+- Opening Issues
+- Suggesting improvements
+- Contributing code
+- Improving documentation
 
-Every contribution, regardless of size, helps make Lumo Browser better.
+Every contribution helps make Lumo Browser better.
 
 ---
 
@@ -219,8 +204,4 @@ Every contribution, regardless of size, helps make Lumo Browser better.
 
 This project is licensed under the **MIT License**.
 
-See the `LICENSE` file for additional information.
-
----
-
-Thank you for trying **Lumo Browser** and supporting its development.
+See the `LICENSE` file for more information.
